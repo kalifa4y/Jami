@@ -3,7 +3,6 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { CartSidebar } from "@/components/CartSidebar";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
-import { ThemeProvider } from "@/components/ThemeProvider";
 import { Toaster } from "@/components/ui/toaster";
 import Index from "@/pages/Index";
 
@@ -21,7 +20,7 @@ const RouteFallback = () => (
 
 const App = () => {
   return (
-    <ThemeProvider>
+    <>
       <Toaster />
       <BrowserRouter>
         <div className="min-h-screen flex flex-col bg-background text-foreground">
@@ -51,7 +50,7 @@ const App = () => {
           <Footer />
         </div>
       </BrowserRouter>
-    </ThemeProvider>
+    </>
   );
 };
 

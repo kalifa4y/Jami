@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, ShoppingBag, X } from "lucide-react";
 import { DemoBanner } from "@/components/DemoBanner";
-import { ThemeToggle } from "@/components/ThemeToggle";
 import { Button } from "@/components/ui/button";
 import { useStore } from "@/store";
 
@@ -69,8 +68,6 @@ export const Navbar = () => {
           </div>
 
           <div className="flex items-center gap-1 sm:gap-2">
-            <ThemeToggle />
-
             <Button
               variant="ghost"
               size="icon"

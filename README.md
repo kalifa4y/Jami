@@ -19,7 +19,7 @@ Vitrine e-commerce de démonstration réalisée pour le portfolio de Kalifa (Osh
 - Catalogue filtrable par catégorie via l'URL (`/produits?categorie=...`), recherche instantanée et tri par prix
 - Modale de fiche produit détaillée avec sélection de quantité et gestion du stock
 - Panier latéral interactif, tunnel de commande simulé et récapitulatif de confirmation
-- Thème clair / sombre avec contrastes conformes WCAG AA
+- Thème sombre éditorial (obsidienne et or) avec contrastes conformes WCAG AA
 
 ## Commandes
 

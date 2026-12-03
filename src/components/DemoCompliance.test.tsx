@@ -4,17 +4,14 @@ import { MemoryRouter } from "react-router-dom";
 import { DemoBanner } from "@/components/DemoBanner";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
-import { ThemeProvider } from "@/components/ThemeProvider";
 
 describe("Portfolio demo compliance & monumental brand", () => {
-  it("renders the top demo notice, large JAMI navbar logo, and monumental footer without real payment numbers", () => {
+  it("renders the top demo notice, large JAMI navbar logo, monumental footer, and no theme toggle", () => {
     const { container } = render(
-      <ThemeProvider>
-        <MemoryRouter>
-          <Navbar />
-          <Footer />
-        </MemoryRouter>
-      </ThemeProvider>
+      <MemoryRouter>
+        <Navbar />
+        <Footer />
+      </MemoryRouter>
     );
 
     expect(
@@ -23,6 +20,10 @@ describe("Portfolio demo compliance & monumental brand", () => {
 
     const brandLinks = screen.getAllByText("JAMI");
     expect(brandLinks.length).toBeGreaterThanOrEqual(2);
+
+    expect(
+      screen.queryByLabelText(/Basculer le thème/i)
+    ).not.toBeInTheDocument();
 
     const html = container.innerHTML;
     expect(html).not.toContain(["73", "38", "67", "43"].join("-"));
