@@ -64,7 +64,7 @@ export const CartSidebar = () => {
           <div className="flex items-center justify-between mb-6 pb-4 border-b border-border">
             <div className="flex items-center gap-2 text-foreground">
               <ShoppingBag className="h-5 w-5 text-accent" aria-hidden="true" />
-              <h2 id="cart-drawer-title" className="text-xl">
+              <h2 id="cart-drawer-title" className="font-brand text-2xl font-medium">
                 Votre panier
               </h2>
             </div>

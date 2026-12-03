@@ -18,8 +18,8 @@ export default {
     extend: {
       fontFamily: {
         brand: ['"Bodoni Moda"', "Georgia", "serif"],
-        sans: ['"Source Serif 4"', "Georgia", "serif"],
-        serif: ['"Source Serif 4"', "Georgia", "serif"],
+        sans: ['"Jost"', "system-ui", "-apple-system", "sans-serif"],
+        serif: ['"Bodoni Moda"', "Georgia", "serif"],
       },
       colors: {
         border: "hsl(var(--border))",

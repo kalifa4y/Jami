@@ -60,11 +60,8 @@ export const ProductDetailDialog = ({
 
           <div className="p-6 sm:p-7 flex flex-col justify-between gap-5">
             <div className="space-y-3">
-              <p className="text-xs uppercase tracking-[0.14em] text-muted-foreground">
-                {categoryLabel}
-              </p>
               <DialogHeader className="text-left space-y-2">
-                <DialogTitle className="text-2xl font-medium leading-snug text-foreground">
+                <DialogTitle className="font-brand text-2xl sm:text-3xl font-medium leading-snug text-foreground">
                   {product.name}
                 </DialogTitle>
                 <p className="num-brand text-3xl sm:text-4xl font-semibold text-accent leading-none pt-1">
@@ -79,8 +76,10 @@ export const ProductDetailDialog = ({
                 {product.details}
               </p>
 
-              <div className="pt-2 border-t border-border text-xs text-muted-foreground flex items-center justify-between gap-2">
-                <span>Format : {product.format}</span>
+              <div className="pt-3 border-t border-border text-xs text-muted-foreground flex flex-wrap items-center justify-between gap-2">
+                <span>
+                  {categoryLabel} · {product.format}
+                </span>
                 <span>
                   Stock démo :{" "}
                   <span className="num-brand text-sm font-semibold text-foreground">

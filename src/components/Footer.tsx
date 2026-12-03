@@ -7,14 +7,18 @@ export const Footer = () => {
       <div className="container mx-auto px-4 sm:px-6">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10">
           <div className="space-y-3">
-            <h2 className="text-lg text-foreground">Maison Jami — Démo Portfolio</h2>
+            <h2 className="font-sans text-base uppercase tracking-[0.08em] font-medium text-foreground">
+              Maison Jami — Démo Portfolio
+            </h2>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-sm">
               Accessoires, bijoux artisanaux et cosmétiques inspirés de l'élégance malienne. Ce site est une vitrine de démonstration portfolio et ne traite aucune vente réelle.
             </p>
           </div>
 
           <div className="space-y-3">
-            <h2 className="text-lg text-foreground">Navigation</h2>
+            <h2 className="font-sans text-base uppercase tracking-[0.08em] font-medium text-foreground">
+              Navigation
+            </h2>
             <ul className="space-y-2 text-sm">
               <li>
                 <Link
@@ -54,7 +58,9 @@ export const Footer = () => {
           </div>
 
           <div className="space-y-3">
-            <h2 className="text-lg text-foreground">Paiement simulé</h2>
+            <h2 className="font-sans text-base uppercase tracking-[0.08em] font-medium text-foreground">
+              Paiement simulé
+            </h2>
             <div className="space-y-1.5 text-sm text-muted-foreground">
               <p>
                 {DEMO_PAYMENT_ACCOUNTS.orangeMoney.label} :{" "}

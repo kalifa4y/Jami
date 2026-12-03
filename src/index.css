@@ -5,22 +5,22 @@
 @layer base {
   :root {
     --background: 28 20% 6%;
-    --foreground: 36 33% 93%;
+    --foreground: 38 38% 95%;
 
     --card: 27 18% 10%;
-    --card-foreground: 36 33% 93%;
+    --card-foreground: 38 38% 95%;
 
     --popover: 27 18% 10%;
-    --popover-foreground: 36 33% 93%;
+    --popover-foreground: 38 38% 95%;
 
     --primary: 40 62% 60%;
     --primary-foreground: 28 20% 6%;
 
     --secondary: 27 15% 15%;
-    --secondary-foreground: 36 33% 93%;
+    --secondary-foreground: 38 38% 95%;
 
     --muted: 27 15% 15%;
-    --muted-foreground: 34 22% 74%;
+    --muted-foreground: 36 22% 76%;
 
     --accent: 40 62% 60%;
     --accent-foreground: 28 20% 6%;
@@ -49,17 +49,24 @@
 
   body {
     @apply bg-background text-foreground antialiased;
-    font-family: 'Source Serif 4', Georgia, serif;
-    font-optical-sizing: auto;
+    font-family: 'Jost', system-ui, -apple-system, sans-serif;
     font-size: 16px;
-    line-height: 1.6;
+    line-height: 1.65;
+    letter-spacing: 0.015em;
     caret-color: hsl(var(--accent));
     overflow-x: hidden;
   }
 
-  h1, h2, h3, h4, h5, h6 {
-    font-family: 'Source Serif 4', Georgia, serif;
+  h1, h2 {
+    font-family: 'Bodoni Moda', Georgia, serif;
     font-optical-sizing: auto;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
+  h3, h4, h5, h6 {
+    font-family: 'Jost', system-ui, -apple-system, sans-serif;
+    letter-spacing: 0.01em;
     text-wrap: balance;
   }
 

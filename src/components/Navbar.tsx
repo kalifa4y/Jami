@@ -55,7 +55,7 @@ export const Navbar = () => {
                   key={item.to}
                   to={item.to}
                   aria-current={isActive ? "page" : undefined}
-                  className={`relative py-2 text-base tracking-wide transition-colors ${
+                  className={`relative py-2 text-base font-medium tracking-[0.04em] transition-colors ${
                     isActive
                       ? "text-accent after:scale-x-100"
                       : "text-foreground/85 hover:text-foreground after:scale-x-0 hover:after:scale-x-100"
@@ -112,7 +112,7 @@ export const Navbar = () => {
                     key={item.to}
                     to={item.to}
                     aria-current={isActive ? "page" : undefined}
-                    className={`px-3 py-3 rounded-sm text-lg transition-colors ${
+                    className={`px-3 py-3 rounded-sm text-lg font-medium transition-colors ${
                       isActive
                         ? "bg-secondary text-accent"
                         : "text-foreground hover:bg-secondary/60"
