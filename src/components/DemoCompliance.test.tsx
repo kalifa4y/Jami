@@ -5,7 +5,7 @@ import { DemoBanner } from "@/components/DemoBanner";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
 
-describe("Portfolio demo compliance & monumental brand", () => {
+describe("Demo banner compliance & monumental brand", () => {
   it("renders the top demo notice, large JAMI navbar logo, monumental footer, and no theme toggle", () => {
     const { container } = render(
       <MemoryRouter>
@@ -15,8 +15,9 @@ describe("Portfolio demo compliance & monumental brand", () => {
     );
 
     expect(
-      screen.getByText(/Ceci n'est pas un vrai site marchand/i)
+      screen.getByText(/Ceci n'est pas un vrai site/i)
     ).toBeInTheDocument();
+    expect(screen.getByText(/C'est juste une démo/i)).toBeInTheDocument();
 
     const brandLinks = screen.getAllByText("JAMI");
     expect(brandLinks.length).toBeGreaterThanOrEqual(2);

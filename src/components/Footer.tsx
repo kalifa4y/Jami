@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { CATEGORIES, DEMO_PAYMENT_ACCOUNTS, DEMO_PAYMENT_WARNING } from "@/data/demoConfig";
+import { CATEGORIES, DEMO_PAYMENT_ACCOUNTS } from "@/data/demoConfig";
 
 export const Footer = () => {
   return (
@@ -8,10 +8,10 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10">
           <div className="space-y-3">
             <h2 className="font-sans text-base uppercase tracking-[0.08em] font-medium text-foreground">
-              Maison Jami — Démo Portfolio
+              Maison Jami
             </h2>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-sm">
-              Accessoires, bijoux artisanaux et cosmétiques inspirés de l'élégance malienne. Ce site est une vitrine de démonstration portfolio et ne traite aucune vente réelle.
+              Accessoires, bijoux artisanaux et cosmétiques inspirés de l'élégance malienne contemporaine.
             </p>
           </div>
 
@@ -59,7 +59,7 @@ export const Footer = () => {
 
           <div className="space-y-3">
             <h2 className="font-sans text-base uppercase tracking-[0.08em] font-medium text-foreground">
-              Paiement simulé
+              Paiement mobile
             </h2>
             <div className="space-y-1.5 text-sm text-muted-foreground">
               <p>
@@ -74,9 +74,6 @@ export const Footer = () => {
                   {DEMO_PAYMENT_ACCOUNTS.wave.number}
                 </span>
               </p>
-              <p className="text-xs text-muted-foreground/90 pt-1">
-                {DEMO_PAYMENT_WARNING}
-              </p>
             </div>
           </div>
         </div>
@@ -84,7 +81,7 @@ export const Footer = () => {
         <div className="border-t border-border/80 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs sm:text-sm text-muted-foreground">
           <p>
             © <span className="num-brand text-sm">{new Date().getFullYear()}</span>{" "}
-            Jami — Projet de démonstration portfolio.
+            Jami. Tous droits réservés.
           </p>
           <p>Bamako, Mali</p>
         </div>

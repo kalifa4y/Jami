@@ -182,7 +182,7 @@ export const CartSidebar = () => {
             onClick={handleCheckout}
             disabled={cart.length === 0}
           >
-            Simuler la commande
+            Commander
           </Button>
         </div>
       </aside>

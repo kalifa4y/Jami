@@ -37,7 +37,7 @@ const Checkout = () => {
       toast({
         title: "Panier vide",
         description:
-          "Ajoutez des produits à votre panier avant de simuler une commande.",
+          "Ajoutez des produits à votre panier avant de passer commande.",
         variant: "destructive",
       });
       navigate("/produits", { replace: true });
@@ -78,8 +78,8 @@ const Checkout = () => {
     });
 
     toast({
-      title: "Commande démo enregistrée",
-      description: `Référence ${createdOrder.id} générée localement (aucun paiement réel).`,
+      title: "Commande enregistrée",
+      description: `Référence ${createdOrder.id} enregistrée avec succès.`,
     });
 
     navigate("/confirmation", {
@@ -97,10 +97,10 @@ const Checkout = () => {
       <div className="container mx-auto px-4 sm:px-6">
         <div className="text-center max-w-2xl mx-auto mb-10 space-y-3">
           <h1 className="text-3xl md:text-4xl text-foreground">
-            Finaliser la commande (démo)
+            Finaliser votre commande
           </h1>
           <p className="text-muted-foreground leading-relaxed">
-            Ce formulaire simule un passage en caisse portfolio : aucune donnée n'est envoyée à un serveur et aucun paiement réel n'est déclenché.
+            Renseignez vos coordonnées et choisissez votre mode de règlement mobile.
           </p>
         </div>
 

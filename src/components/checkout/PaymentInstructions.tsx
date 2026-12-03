@@ -8,8 +8,9 @@ export const PaymentInstructions = ({
   return (
     <div className="mt-6 p-4 bg-secondary/70 rounded-sm text-sm text-foreground/90 leading-relaxed">
       <p>
-        Mode démonstration : la validation simule l'enregistrement d'une commande{" "}
-        {paymentMethod} sans aucun prélèvement ni envoi réel.
+        Après avoir confirmé votre commande, effectuez votre règlement via{" "}
+        {paymentMethod} puis contactez-nous sur WhatsApp avec votre référence
+        pour organiser la livraison.
       </p>
     </div>
   );

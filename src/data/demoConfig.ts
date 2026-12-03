@@ -1,23 +1,20 @@
 import { ProductCategory } from "@/types";
 
 export const DEMO_BANNER_TEXT =
-  "Ceci n'est pas un vrai site marchand — Projet de démonstration portfolio (aucune commande ni paiement réel).";
+  "Ceci n'est pas un vrai site — C'est juste une démo.";
 
 export const DEMO_PAYMENT_ACCOUNTS = {
   orangeMoney: {
-    label: "Orange Money (Démo)",
+    label: "Orange Money",
     number: "70-00-00-00",
     shortCode: "OM",
   },
   wave: {
-    label: "Wave (Démo)",
+    label: "Wave",
     number: "71-00-00-00",
     shortCode: "W",
   },
 } as const;
-
-export const DEMO_PAYMENT_WARNING =
-  "Numéros fictifs de démonstration — ne pas effectuer de virement réel.";
 
 export interface CategoryMeta {
   id: ProductCategory;

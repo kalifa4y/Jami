@@ -12,7 +12,7 @@ const NotFound = () => {
           Page introuvable
         </h1>
         <p className="text-muted-foreground leading-relaxed">
-          La page demandée n'existe pas ou a été déplacée dans cette démonstration portfolio.
+          La page demandée n'existe pas ou a été déplacée.
         </p>
         <div className="pt-2">
           <Button asChild className="h-11 px-6 rounded-sm">

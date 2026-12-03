@@ -71,7 +71,7 @@ const Products = () => {
             Nos produits
           </h1>
           <p className="text-muted-foreground leading-relaxed">
-            Découvrez notre sélection de cosmétiques, bijoux artisanaux et accessoires de démonstration. Cliquez sur un article pour consulter sa fiche complète.
+            Découvrez notre sélection de cosmétiques, bijoux artisanaux et accessoires façonnés avec soin. Cliquez sur un article pour consulter sa fiche complète.
           </p>
         </div>
 

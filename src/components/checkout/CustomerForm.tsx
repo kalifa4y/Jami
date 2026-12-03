@@ -32,7 +32,7 @@ export const CustomerForm = ({
   return (
     <form onSubmit={onSubmit} noValidate>
       <SectionCard>
-        <SectionHeader title="Vos informations (démo)" />
+        <SectionHeader title="Vos informations" />
 
         <FormTextField
           label="Nom complet"
@@ -57,7 +57,7 @@ export const CustomerForm = ({
           required
         />
 
-        <SectionHeader title="Méthode de paiement simulée" className="mt-6" />
+        <SectionHeader title="Méthode de paiement" className="mt-6" />
 
         <PaymentMethodSection
           selectedMethod={paymentMethod}
@@ -65,7 +65,7 @@ export const CustomerForm = ({
         />
 
         <Button type="submit" className="w-full h-11 rounded-sm">
-          Simuler la confirmation de commande
+          Confirmer la commande
         </Button>
       </SectionCard>
     </form>

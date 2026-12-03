@@ -34,11 +34,11 @@ describe("Checkout -> Confirmation flow", () => {
     await user.type(screen.getByLabelText(/Nom complet/i), "Mariam Diallo");
     await user.type(screen.getByLabelText(/Numéro de téléphone/i), "70 11 22 33");
     await user.click(
-      screen.getByRole("button", { name: /Simuler la confirmation/i })
+      screen.getByRole("button", { name: /Confirmer la commande/i })
     );
 
     expect(
-      await screen.findByText(/Commande simulée avec succès/i)
+      await screen.findByText(/Merci pour votre commande/i)
     ).toBeInTheDocument();
     expect(screen.getByText(/Mariam Diallo/i)).toBeInTheDocument();
     expect(screen.getByText(/70-00-00-00/i)).toBeInTheDocument();

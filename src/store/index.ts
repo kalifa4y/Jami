@@ -48,7 +48,7 @@ export const useStore = create<StoreState>()(
             if (nextQty === existingItem.quantity) {
               toast({
                 title: "Stock maximum atteint",
-                description: `${product.name} est limité à ${product.stock} unités dans cette démo.`,
+                description: `${product.name} est limité à ${product.stock} unités disponibles.`,
               });
               return { cartOpen: openSidebar || state.cartOpen };
             }
@@ -121,7 +121,7 @@ export const useStore = create<StoreState>()(
       },
     }),
     {
-      name: "jami-portfolio-store",
+      name: "jami-store",
       partialize: (state) => ({
         cart: state.cart,
         orders: state.orders,

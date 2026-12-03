@@ -40,7 +40,7 @@ const Index = () => {
               L'esprit de la maison Jami
             </h2>
             <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-              Imaginée pour une vitrine e-commerce portfolio, la collection Jami associe savoir-faire artisanal malien et lignes épurées : karité, laiton martelé et soie graphique.
+              Née à Bamako, la collection Jami associe savoir-faire artisanal malien et lignes épurées : beurre de karité, laiton martelé et soie graphique.
             </p>
           </div>
         </div>

@@ -81,7 +81,7 @@ export const ProductDetailDialog = ({
                   {categoryLabel} · {product.format}
                 </span>
                 <span>
-                  Stock démo :{" "}
+                  En stock :{" "}
                   <span className="num-brand text-sm font-semibold text-foreground">
                     {product.stock}
                   </span>{" "}

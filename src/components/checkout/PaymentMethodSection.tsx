@@ -1,4 +1,4 @@
-import { DEMO_PAYMENT_ACCOUNTS, DEMO_PAYMENT_WARNING } from "@/data/demoConfig";
+import { DEMO_PAYMENT_ACCOUNTS } from "@/data/demoConfig";
 import type { PaymentMethod } from "@/types";
 import { PaymentMethodOption } from "./PaymentMethodOption";
 
@@ -25,9 +25,6 @@ export const PaymentMethodSection = ({
         selected={selectedMethod === "Wave"}
         onSelect={() => onMethodSelect("Wave")}
       />
-      <p className="text-xs text-muted-foreground pt-1">
-        {DEMO_PAYMENT_WARNING}
-      </p>
     </div>
   );
 };
