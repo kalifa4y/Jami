@@ -20,7 +20,7 @@
     --secondary-foreground: 36 33% 93%;
 
     --muted: 27 15% 15%;
-    --muted-foreground: 33 18% 68%;
+    --muted-foreground: 34 22% 74%;
 
     --accent: 40 62% 60%;
     --accent-foreground: 28 20% 6%;
@@ -49,13 +49,17 @@
 
   body {
     @apply bg-background text-foreground antialiased;
-    font-family: 'Jacques Francois', Georgia, serif;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-optical-sizing: auto;
+    font-size: 16px;
+    line-height: 1.6;
     caret-color: hsl(var(--accent));
     overflow-x: hidden;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Jacques Francois', Georgia, serif;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-optical-sizing: auto;
     text-wrap: balance;
   }
 
@@ -73,6 +77,12 @@
 @layer utilities {
   .tabular-nums {
     font-variant-numeric: tabular-nums;
+  }
+
+  .num-brand {
+    font-family: 'Bodoni Moda', Georgia, serif;
+    font-variant-numeric: lining-nums tabular-nums;
+    font-optical-sizing: auto;
   }
 }
 

@@ -29,9 +29,12 @@ export const PaymentMethodOption = ({
         className="mr-3 h-4 w-4 accent-current"
       />
       <div className="flex-1 flex items-center justify-between gap-2">
-        <span className="text-foreground">{method}</span>
-        <span className="text-sm text-muted-foreground tabular-nums">
-          {phone} (Démo)
+        <span className="text-foreground font-medium">{method}</span>
+        <span className="text-sm text-muted-foreground">
+          <span className="num-brand text-base sm:text-lg font-semibold text-foreground">
+            {phone}
+          </span>{" "}
+          (Démo)
         </span>
       </div>
     </label>

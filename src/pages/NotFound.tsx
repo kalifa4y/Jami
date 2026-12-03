@@ -5,7 +5,7 @@ const NotFound = () => {
   return (
     <div className="py-24 px-4 flex items-center justify-center bg-background text-foreground">
       <div className="text-center max-w-md space-y-5">
-        <p className="font-brand text-6xl sm:text-7xl text-accent tabular-nums">
+        <p className="num-brand text-6xl sm:text-7xl font-semibold text-accent">
           404
         </p>
         <h1 className="text-2xl sm:text-3xl text-foreground">

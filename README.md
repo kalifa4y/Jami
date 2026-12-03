@@ -15,7 +15,7 @@ Vitrine e-commerce de démonstration réalisée pour le portfolio de Kalifa (Osh
 ## Fonctionnalités principales
 
 - Bandeau permanent rappelant qu'il s'agit d'une démonstration portfolio
-- Identité typographique éditoriale : `Bodoni Moda` pour le logotype `JAMI` et `Jacques Francois` pour l'ensemble du contenu
+- Identité typographique éditoriale : `Bodoni Moda` pour le logotype `JAMI`, les prix, totaux et chiffres clés, et `Source Serif 4` pour l'ensemble des textes et interfaces
 - Catalogue filtrable par catégorie via l'URL (`/produits?categorie=...`), recherche instantanée et tri par prix
 - Modale de fiche produit détaillée avec sélection de quantité et gestion du stock
 - Panier latéral interactif, tunnel de commande simulé et récapitulatif de confirmation

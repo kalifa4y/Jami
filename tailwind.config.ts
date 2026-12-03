@@ -18,8 +18,8 @@ export default {
     extend: {
       fontFamily: {
         brand: ['"Bodoni Moda"', "Georgia", "serif"],
-        sans: ['"Jacques Francois"', "Georgia", "serif"],
-        serif: ['"Jacques Francois"', "Georgia", "serif"],
+        sans: ['"Source Serif 4"', "Georgia", "serif"],
+        serif: ['"Source Serif 4"', "Georgia", "serif"],
       },
       colors: {
         border: "hsl(var(--border))",

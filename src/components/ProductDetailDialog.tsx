@@ -64,13 +64,13 @@ export const ProductDetailDialog = ({
                 {categoryLabel}
               </p>
               <DialogHeader className="text-left space-y-2">
-                <DialogTitle className="text-2xl font-normal leading-snug text-foreground">
+                <DialogTitle className="text-2xl font-medium leading-snug text-foreground">
                   {product.name}
                 </DialogTitle>
-                <p className="text-xl text-accent tabular-nums">
+                <p className="num-brand text-3xl sm:text-4xl font-semibold text-accent leading-none pt-1">
                   {formatPrice(product.price)}
                 </p>
-                <DialogDescription className="text-sm text-foreground/85 leading-relaxed pt-1">
+                <DialogDescription className="text-[15px] text-foreground/90 leading-relaxed pt-1">
                   {product.description}
                 </DialogDescription>
               </DialogHeader>
@@ -81,8 +81,12 @@ export const ProductDetailDialog = ({
 
               <div className="pt-2 border-t border-border text-xs text-muted-foreground flex items-center justify-between gap-2">
                 <span>Format : {product.format}</span>
-                <span className="tabular-nums">
-                  Stock démo : {product.stock} unités
+                <span>
+                  Stock démo :{" "}
+                  <span className="num-brand text-sm font-semibold text-foreground">
+                    {product.stock}
+                  </span>{" "}
+                  unités
                 </span>
               </div>
             </div>
@@ -102,7 +106,7 @@ export const ProductDetailDialog = ({
                   >
                     <Minus className="h-4 w-4" />
                   </Button>
-                  <span className="w-8 text-center tabular-nums text-base">
+                  <span className="w-8 text-center num-brand text-xl font-semibold">
                     {quantity}
                   </span>
                   <Button

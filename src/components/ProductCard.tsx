@@ -39,14 +39,14 @@ export const ProductCard = ({ product, onSelect }: ProductCardProps) => {
             onClick={() => onSelect?.(product)}
             className="text-left hover:text-accent transition-colors"
           >
-            <h3 className="text-lg leading-snug text-foreground">
+            <h3 className="text-lg font-medium leading-snug text-foreground">
               {product.name}
             </h3>
           </button>
-          <p className="text-accent text-base mt-1.5 tabular-nums">
+          <p className="num-brand text-2xl sm:text-[1.65rem] font-semibold tracking-tight text-accent mt-2 leading-none">
             {formatPrice(product.price)}
           </p>
-          <p className="text-muted-foreground text-sm mt-2 line-clamp-2 leading-relaxed">
+          <p className="text-muted-foreground text-[15px] mt-2.5 line-clamp-2 leading-relaxed">
             {product.description}
           </p>
         </div>

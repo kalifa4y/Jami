@@ -35,8 +35,11 @@ const Confirmation = () => {
               Commande simulée avec succès
             </h1>
             {order && (
-              <p className="text-sm text-accent tabular-nums">
-                Référence de démonstration : #{order.id}
+              <p className="text-sm text-muted-foreground">
+                Référence de démonstration :{" "}
+                <span className="num-brand text-lg font-semibold text-accent">
+                  #{order.id}
+                </span>
               </p>
             )}
             <p className="text-muted-foreground leading-relaxed">
@@ -54,24 +57,27 @@ const Confirmation = () => {
                   Méthode : <span className="text-foreground">{order.paymentMethod}</span>
                 </span>
               </div>
-              <ul className="space-y-2 text-sm">
+              <ul className="space-y-2.5 text-sm">
                 {order.items.map((item) => (
                   <li
                     key={item.product.id}
-                    className="flex justify-between gap-4"
+                    className="flex justify-between items-baseline gap-4"
                   >
                     <span className="text-foreground">
-                      {item.product.name} × {item.quantity}
+                      {item.product.name} ×{" "}
+                      <span className="num-brand text-base font-semibold">
+                        {item.quantity}
+                      </span>
                     </span>
-                    <span className="text-foreground tabular-nums">
+                    <span className="num-brand text-base sm:text-lg font-semibold text-foreground shrink-0">
                       {formatPrice(item.product.price * item.quantity)}
                     </span>
                   </li>
                 ))}
               </ul>
-              <div className="border-t border-border pt-3 flex justify-between text-base">
+              <div className="border-t border-border pt-3 flex justify-between items-baseline text-base">
                 <span className="text-foreground">Total simulé</span>
-                <span className="text-accent tabular-nums">
+                <span className="num-brand text-2xl sm:text-3xl font-semibold text-accent leading-none">
                   {formatPrice(order.total)}
                 </span>
               </div>
@@ -87,7 +93,7 @@ const Confirmation = () => {
                 <p className="text-sm text-foreground">
                   {DEMO_PAYMENT_ACCOUNTS.orangeMoney.label}
                 </p>
-                <p className="text-lg text-accent tabular-nums mt-1">
+                <p className="num-brand text-2xl font-semibold text-accent mt-1">
                   {DEMO_PAYMENT_ACCOUNTS.orangeMoney.number}
                 </p>
               </div>
@@ -95,7 +101,7 @@ const Confirmation = () => {
                 <p className="text-sm text-foreground">
                   {DEMO_PAYMENT_ACCOUNTS.wave.label}
                 </p>
-                <p className="text-lg text-accent tabular-nums mt-1">
+                <p className="num-brand text-2xl font-semibold text-accent mt-1">
                   {DEMO_PAYMENT_ACCOUNTS.wave.number}
                 </p>
               </div>

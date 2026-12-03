@@ -79,7 +79,7 @@ export const Navbar = () => {
             >
               <ShoppingBag className="h-5 w-5" />
               {cartItemCount > 0 && (
-                <span className="absolute top-1 right-1 bg-accent text-accent-foreground rounded-full text-[11px] min-w-[1.25rem] h-5 px-1 flex items-center justify-center tabular-nums">
+                <span className="absolute top-1 right-1 bg-accent text-accent-foreground rounded-full num-brand font-semibold text-xs min-w-[1.25rem] h-5 px-1 flex items-center justify-center">
                   {cartItemCount}
                 </span>
               )}

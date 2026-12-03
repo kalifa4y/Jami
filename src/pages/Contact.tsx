@@ -33,7 +33,7 @@ const Contact = () => {
                 <h3 className="text-lg text-foreground mb-1">
                   {DEMO_PAYMENT_ACCOUNTS.orangeMoney.label}
                 </h3>
-                <p className="text-xl text-accent tabular-nums">
+                <p className="num-brand text-2xl sm:text-3xl font-semibold text-accent">
                   {DEMO_PAYMENT_ACCOUNTS.orangeMoney.number}
                 </p>
               </div>
@@ -45,7 +45,7 @@ const Contact = () => {
                 <h3 className="text-lg text-foreground mb-1">
                   {DEMO_PAYMENT_ACCOUNTS.wave.label}
                 </h3>
-                <p className="text-xl text-accent tabular-nums">
+                <p className="num-brand text-2xl sm:text-3xl font-semibold text-accent">
                   {DEMO_PAYMENT_ACCOUNTS.wave.number}
                 </p>
               </div>
@@ -70,15 +70,15 @@ const Contact = () => {
               Horaires indicatifs (Bamako)
             </h2>
             <dl className="space-y-2.5 text-sm sm:text-base">
-              <div className="flex justify-between gap-4 border-b border-border/60 pb-2">
+              <div className="flex justify-between items-baseline gap-4 border-b border-border/60 pb-2">
                 <dt className="text-foreground">Lundi - Vendredi</dt>
-                <dd className="text-muted-foreground tabular-nums">09h00 - 18h00</dd>
+                <dd className="num-brand text-lg text-foreground">09h00 - 18h00</dd>
               </div>
-              <div className="flex justify-between gap-4 border-b border-border/60 pb-2">
+              <div className="flex justify-between items-baseline gap-4 border-b border-border/60 pb-2">
                 <dt className="text-foreground">Samedi</dt>
-                <dd className="text-muted-foreground tabular-nums">10h00 - 16h00</dd>
+                <dd className="num-brand text-lg text-foreground">10h00 - 16h00</dd>
               </div>
-              <div className="flex justify-between gap-4">
+              <div className="flex justify-between items-baseline gap-4">
                 <dt className="text-foreground">Dimanche</dt>
                 <dd className="text-muted-foreground">Fermé</dd>
               </div>

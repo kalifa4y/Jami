@@ -55,14 +55,18 @@ export const Footer = () => {
 
           <div className="space-y-3">
             <h2 className="text-lg text-foreground">Paiement simulé</h2>
-            <div className="space-y-1.5 text-sm text-muted-foreground tabular-nums">
+            <div className="space-y-1.5 text-sm text-muted-foreground">
               <p>
                 {DEMO_PAYMENT_ACCOUNTS.orangeMoney.label} :{" "}
-                <span className="text-foreground">{DEMO_PAYMENT_ACCOUNTS.orangeMoney.number}</span>
+                <span className="num-brand text-lg font-semibold text-foreground">
+                  {DEMO_PAYMENT_ACCOUNTS.orangeMoney.number}
+                </span>
               </p>
               <p>
                 {DEMO_PAYMENT_ACCOUNTS.wave.label} :{" "}
-                <span className="text-foreground">{DEMO_PAYMENT_ACCOUNTS.wave.number}</span>
+                <span className="num-brand text-lg font-semibold text-foreground">
+                  {DEMO_PAYMENT_ACCOUNTS.wave.number}
+                </span>
               </p>
               <p className="text-xs text-muted-foreground/90 pt-1">
                 {DEMO_PAYMENT_WARNING}
@@ -72,7 +76,10 @@ export const Footer = () => {
         </div>
 
         <div className="border-t border-border/80 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs sm:text-sm text-muted-foreground">
-          <p>© {new Date().getFullYear()} Jami — Projet de démonstration portfolio.</p>
+          <p>
+            © <span className="num-brand text-sm">{new Date().getFullYear()}</span>{" "}
+            Jami — Projet de démonstration portfolio.
+          </p>
           <p>Bamako, Mali</p>
         </div>
       </div>

@@ -113,10 +113,10 @@ export const CartSidebar = () => {
                   </div>
 
                   <div className="flex-1 min-w-0">
-                    <h3 className="text-foreground text-base leading-snug truncate">
+                    <h3 className="text-foreground text-base font-medium leading-snug truncate">
                       {item.product.name}
                     </h3>
-                    <p className="text-sm text-accent mb-2 tabular-nums">
+                    <p className="num-brand text-lg font-semibold text-accent mb-2">
                       {formatPrice(item.product.price)}
                     </p>
 
@@ -133,7 +133,7 @@ export const CartSidebar = () => {
                       >
                         <Minus className="h-3.5 w-3.5" />
                       </Button>
-                      <span className="w-7 text-center text-foreground tabular-nums">
+                      <span className="w-7 text-center text-foreground num-brand text-lg font-semibold">
                         {item.quantity}
                       </span>
                       <Button
@@ -169,9 +169,9 @@ export const CartSidebar = () => {
         </div>
 
         <div className="mt-6 pt-4 border-t border-border">
-          <div className="flex justify-between text-lg mb-4 text-foreground">
+          <div className="flex justify-between items-baseline text-lg mb-4 text-foreground">
             <span>Total</span>
-            <span className="tabular-nums text-accent">
+            <span className="num-brand text-2xl sm:text-3xl font-semibold text-accent leading-none">
               {formatPrice(total)}
             </span>
           </div>
