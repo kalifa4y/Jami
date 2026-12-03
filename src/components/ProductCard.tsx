@@ -43,7 +43,7 @@ export const ProductCard = ({ product, onSelect }: ProductCardProps) => {
               {product.name}
             </h3>
           </button>
-          <p className="num-brand text-2xl sm:text-[1.65rem] font-semibold tracking-tight text-accent mt-2 leading-none">
+          <p className="num-brand text-2xl sm:text-[1.65rem] font-semibold text-accent mt-2 leading-none">
             {formatPrice(product.price)}
           </p>
           <p className="text-muted-foreground text-[15px] mt-2.5 line-clamp-2 leading-relaxed">

@@ -87,9 +87,9 @@
   }
 
   .num-brand {
-    font-family: 'Bodoni Moda', Georgia, serif;
+    font-family: 'Jost', system-ui, -apple-system, sans-serif;
     font-variant-numeric: lining-nums tabular-nums;
-    font-optical-sizing: auto;
+    letter-spacing: 0.01em;
   }
 }
 
